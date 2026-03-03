@@ -1,18 +1,10 @@
-# Apple store online
-Selling and Import/Export Services
+# Apple Store Online Business
 
-## About Us
-We specialize in selling and importing/exporting iPhones at competitive prices.
+Welcome to our online Apple store where you can find a wide range of products and services.
 
-## Contact & Links
-- **Repository:** https://github.com/nwanasgodas/Iphone-cheaper-
-- **License:** CC0 1.0 Universal (Public Domain)
+## Services Offered
+- Product Sales
+- Customer Support
+- Repair and Maintenance
 
-## Services
-- Import/Export
-- Wholesale
-- Retail Sales
-
----
-
-**License:** This project is released under CC0 1.0 Universal
+For more information about our offerings and how to make a purchase, feel free to explore our site.
